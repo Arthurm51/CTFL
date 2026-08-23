@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CTFL 4.0 — Índice</title>
+<style>
+  :root{
+    --paper:#eef1ee; --paper-raised:#ffffff; --paper-sunken:#e2e8e2;
+    --ink:#182220; --ink-soft:#4c5b57; --ink-faint:#7c8a85;
+    --accent:#0e7c74; --accent-deep:#0a5750; --accent-tint:#dcefec;
+    --line:#d2d9d2; --line-strong:#b7c1b8;
+    --shadow:0 10px 30px -14px rgba(15,25,23,0.28);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#0e1413; --paper-raised:#161f1d; --paper-sunken:#0a0f0e;
+      --ink:#e9efec; --ink-soft:#a9b7b2; --ink-faint:#71807a;
+      --accent:#45d8c6; --accent-deep:#8fe9dc; --accent-tint:#14302c;
+      --line:#283330; --line-strong:#3a4844;
+      --shadow:0 10px 30px -14px rgba(0,0,0,0.6);
+    }
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; min-height:100vh; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    display:flex; align-items:center; justify-content:center; padding:40px 20px;
+  }
+  .wrap{ max-width:760px; width:100%; }
+  .eyebrow{ color:var(--accent-deep); font-weight:700; font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; text-align:center; }
+  h1{ text-align:center; margin:8px 0 6px; font-size:1.8rem; }
+  .sub{ text-align:center; color:var(--ink-faint); margin:0 0 36px; }
+  .grid{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  @media (max-width:600px){ .grid{ grid-template-columns:1fr; } }
+  a.card{
+    display:block; background:var(--paper-raised); border:1px solid var(--line);
+    border-radius:14px; padding:20px 22px; text-decoration:none; color:var(--ink);
+    box-shadow:var(--shadow); transition:transform .15s ease, border-color .15s ease;
+  }
+  a.card:hover{ transform:translateY(-2px); border-color:var(--accent); }
+  .num{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:32px; height:32px; border-radius:50%; background:var(--accent-tint); color:var(--accent-deep);
+    font-weight:700; font-size:.9rem; margin-bottom:10px;
+  }
+  .card h2{ margin:0 0 4px; font-size:1.05rem; }
+  .card p{ margin:0; color:var(--ink-faint); font-size:.85rem; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">CTFL 4.0</div>
+    <h1>Guia de Estudo</h1>
+    <p class="sub">Escolha um capítulo para começar</p>
+    <div class="grid">
+      <a class="card" href="CTFL Cap. 1 — Fundamentos de Teste.html">
+        <span class="num">1</span>
+        <h2>Fundamentos de Teste</h2>
+        <p>O que é teste, princípios, atividades e papéis.</p>
+      </a>
+      <a class="card" href="CTFL Cap. 2 — Teste ao Longo do Ciclo de Vida.html">
+        <span class="num">2</span>
+        <h2>Teste ao Longo do Ciclo de Vida</h2>
+        <p>SDLC, TDD/ATDD/BDD, DevOps, níveis e tipos de teste.</p>
+      </a>
+      <a class="card" href="CTFL Cap. 3 — Teste Estático.html">
+        <span class="num">3</span>
+        <h2>Teste Estático</h2>
+        <p>Revisões, análise estática e processo de revisão.</p>
+      </a>
+      <a class="card" href="CTFL Cap. 4 — Análise e Modelagem de Teste.html">
+        <span class="num">4</span>
+        <h2>Análise e Modelagem de Teste</h2>
+        <p>Técnicas caixa-preta, caixa-branca e baseadas em experiência.</p>
+      </a>
+      <a class="card" href="CTFL Cap. 5 — Gerenciamento das Atividades de Teste.html">
+        <span class="num">5</span>
+        <h2>Gerenciamento das Atividades de Teste</h2>
+        <p>Planejamento, risco, monitoramento e defeitos.</p>
+      </a>
+      <a class="card" href="CTFL Cap. 6 — Ferramentas de Teste.html">
+        <span class="num">6</span>
+        <h2>Ferramentas de Teste</h2>
+        <p>Categorias de ferramentas, benefícios e riscos da automação.</p>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
