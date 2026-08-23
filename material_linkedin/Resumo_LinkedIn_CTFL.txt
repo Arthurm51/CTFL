@@ -1,0 +1,21 @@
+CTFL Foundation Level — resumo dos 6 capítulos
+
+Nas últimas semanas venho estudando pro CTFL (ISTQB/BSTQB) e resolvi transformar minhas anotações em material de estudo — um carrossel por capítulo, sempre no formato "o que mais cai na prova". Deixo aqui um resumo rápido de cada um pra quem também está na jornada:
+
+Capítulo 1 — Fundamentos de Teste
+O que é teste de software, por que ele é necessário e os 7 princípios que guiam a área (defeitos existem mesmo sem bugs visíveis, teste exaustivo é impossível, etc.). Também entra o processo fundamental de teste e a psicologia por trás — por que um bom testador pensa diferente de quem só desenvolve.
+
+Capítulo 2 — Teste ao Longo do Ciclo de Vida
+Como o teste se encaixa em modelos sequenciais x iterativos, o papel do TDD/ATDD/BDD e do shift-left no DevOps, os 5 níveis de teste (de unidade a aceitação) e a diferença entre teste de confirmação e teste de regressão.
+
+Capítulo 3 — Teste Estático
+A diferença entre teste estático e dinâmico, o processo de revisão em 5 atividades, os 4 tipos de revisão (informal, walkthrough, técnica, inspeção) e por que revisão não é a mesma coisa que análise estática de código.
+
+Capítulo 4 — Análise e Modelagem de Teste
+As técnicas caixa-preta, caixa-branca e baseada em experiência. Particionamento de Equivalência x Análise de Valor de Limite, cobertura de ramificação x de instrução, e como escrever boas histórias de usuário com 3Cs e INVEST.
+
+Capítulo 5 — Gerenciamento das Atividades de Teste
+DoR x DoD em ágil, a fórmula de estimativa de três pontos, os modelos de Pirâmide de Teste e Quadrantes de Marick, e a diferença clássica (e pegadinha de prova) entre severidade e prioridade de um defeito.
+
+Capítulo 6 — Ferramentas de Teste
+As categorias de ferramentas de apoio à gestão e à execução, os benefícios e riscos de automatizar, por que uma mesma ferramenta pode se encaixar em várias categorias, e o lembrete final: ferramenta é meio, não fim — quem decide o que testar continua sendo o testador.
