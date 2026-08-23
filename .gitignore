@@ -3,3 +3,13 @@
 local.env
 tmp/
 .claude/settings.local.json
+
+# Não faz parte da versão web (mantidos só localmente)
+baralhos/
+materiais_de_estudo/
+material_linkedin/
+material_powerpoint/
+provas/
+syllabus_ctfl_4.0br.md
+syllabus_ctfl_4.0br.pdf
+Prompt claude code.txt
