@@ -46,12 +46,23 @@
   }
   .card h2{ margin:0 0 4px; font-size:1.05rem; }
   .card p{ margin:0; color:var(--ink-faint); font-size:.85rem; }
+  .method-btn{
+    display:flex; width:fit-content; align-items:center; gap:8px; margin:14px auto 12px;
+    padding:10px 18px; border-radius:999px; background:var(--accent-tint); color:var(--accent-deep);
+    border:1px solid var(--accent); font-weight:700; font-size:.92rem; text-decoration:none;
+    box-shadow:var(--shadow); transition:transform .15s ease;
+  }
+  .method-btn:hover{ transform:translateY(-2px); }
 </style>
 </head>
 <body>
   <div class="wrap">
     <div class="eyebrow">CTFL 4.0</div>
     <h1>Guia de Estudo</h1>
+    <a class="method-btn" href="CTFL — Meu Método de Estudo.html">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M12 14v4M8 21h8"/></svg>
+      Meu método de estudo
+    </a>
     <p class="sub">Escolha um capítulo para começar</p>
     <div class="grid">
       <a class="card" href="CTFL Cap. 1 — Fundamentos de Teste.html">
